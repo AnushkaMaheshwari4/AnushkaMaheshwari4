@@ -1,9 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:E9D5FF,100:C4B5FD&text=Anushka%20Maheshwari&fontColor=111111&fontSize=48&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Data%20Analyst&descAlignY=60" width="100%" alt="Anushka Maheshwari" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0EA5E9,100:14B8A6&text=Anushka%20Maheshwari&fontColor=FFFFFF&fontSize=48&fontAlignY=36&desc=Building%20interfaces.%20Exploring%20data.&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Anushka Maheshwari" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=React+%2B+Tailwind+CSS;Python+%7C+Pandas+%7C+MySQL;Smart+India+Hackathon+Institutional+Finalist" alt="Typing intro" />
-
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=650&lines=Frontend+%26+Full+Stack+Developer;Aspiring+Data+Analyst;AI+Enthusiast;Turning+Data+into+Insights" alt="Frontend and Full Stack Developer, Aspiring Data Analyst, AI Enthusiast" />
 </div>
 
 ## 👩‍💻 About Me
