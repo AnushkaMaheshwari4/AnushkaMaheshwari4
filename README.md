@@ -8,7 +8,7 @@
 
 ## 👩‍💻 About Me
 
-- B.Tech Computer Science graduate (2026), Bharat Institute of Technology, Meerut
+- B.Tech Computer Science graduate (2026), Bharat Institute of Technology, Ghaziabad
 - Frontend Developer Intern at Celebal Technologies and Web Development Intern at Prodesk IT (virtual)
 - 2x Institutional Finalist, Smart India Hackathon (2024, 2025)
 - President of CreativeHub, our college creative/cultural club
@@ -17,11 +17,35 @@
 ## ⚡ Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=js,python,html,css,react,tailwind,mysql,git,github" alt="JavaScript, Python, HTML, CSS, React, Tailwind, MySQL, Git, GitHub" />
+<br>
+<img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=python" width="48" alt="Python" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=react" width="48" alt="React" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" />
+<br><br>
+
+**📊 Data:** NumPy &nbsp;•&nbsp; Pandas &nbsp;•&nbsp; Data Cleaning &nbsp;•&nbsp; Jupyter Notebook
+
+<br>
+
+**🤖 AI:** Generative AI &nbsp;•&nbsp; Prompt Engineering
+
 </div>
 
-**Data:** NumPy, Pandas, Data Cleaning, Jupyter Notebook
-**AI:** Generative AI, Prompt Engineering
+<br>
 
 ## 🚀 Featured Projects
 
